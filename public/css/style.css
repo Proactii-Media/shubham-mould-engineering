@@ -18559,4 +18559,8 @@ strong {
         text-align: center;
     }
 
+    .scroltop{
+        display: none !important;
+    }
+
 }
